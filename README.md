@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anneau Landing Page
 
-## Getting Started
+A modern, responsive landing page for Anneau - a powerful app switcher for macOS.
 
-First, run the development server:
+## Tech Stack
+
+- **Next.js 15** - React framework with App Router
+- **Tailwind CSS** - Utility-first CSS framework
+- **TypeScript** - Type-safe development
+- **Heroicons** - Beautiful hand-crafted SVG icons
+
+## Features
+
+- ✨ Modern gradient design with glass morphism effects
+- 📱 Fully responsive (mobile, tablet, desktop)
+- 🎨 8 feature cards with hover animations
+- 🎥 Video demo section (placeholder)
+- ⚡ Lightning-fast performance
+- 🌙 Clean, minimal design following the Minimalist Modern design system
+
+## Development
 
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the landing page.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Production build
+npm run build
 
-## Learn More
+# Start production server
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Vercel (Recommended)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Push this repository to GitHub
+2. Import the project in [Vercel](https://vercel.com)
+3. Deploy with one click
 
-## Deploy on Vercel
+### Other Platforms
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This is a standard Next.js application and can be deployed to:
+- Netlify
+- AWS Amplify
+- Railway
+- Any platform supporting Node.js
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Customization
+
+### Update Content
+
+Edit `/app/page.tsx` to update:
+- Hero section text
+- Feature descriptions
+- CTA buttons
+- Footer links
+
+### Update Styling
+
+Edit `/app/globals.css` or modify Tailwind classes in components.
+
+### Add Video Demo
+
+Place your demo video as `/public/demo.mp4` (currently using placeholder).
+
+## Project Structure
+
+```
+anneau-landing/
+├── app/
+│   ├── layout.tsx      # Root layout with metadata
+│   ├── page.tsx        # Main landing page
+│   └── globals.css     # Global styles
+├── public/
+│   └── anneau-icon.png # App icon
+└── package.json
+```
+
+## License
+
+GPL-3.0 License - Same as the main Anneau project.
+
+---
+
+Made with ❤️ for the Anneau project by [Helson Lin](https://github.com/helson-lin)
